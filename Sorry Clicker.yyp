@@ -1,0 +1,48 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Sorry Clicker",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Assets","folderPath":"folders/Assets.yy","name":"Assets","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Assets/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Assets/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2026.1.1.34",
+  },
+  "name":"Sorry Clicker",
+  "resources":[
+    {"id":{"name":"f_compteur","path":"fonts/f_compteur/f_compteur.yy",},},
+    {"id":{"name":"obj_Alice","path":"objects/obj_Alice/obj_Alice.yy",},},
+    {"id":{"name":"obj_floating_sorry","path":"objects/obj_floating_sorry/obj_floating_sorry.yy",},},
+    {"id":{"name":"obj_manager","path":"objects/obj_manager/obj_manager.yy",},},
+    {"id":{"name":"obj_shop_icon","path":"objects/obj_shop_icon/obj_shop_icon.yy",},},
+    {"id":{"name":"Clicker_room","path":"rooms/Clicker_room/Clicker_room.yy",},},
+    {"id":{"name":"spr_AliceNRV","path":"sprites/spr_AliceNRV/spr_AliceNRV.yy",},},
+    {"id":{"name":"spr_AlicePH_67","path":"sprites/spr_AlicePH_67/spr_AlicePH_67.yy",},},
+    {"id":{"name":"spr_AlicePH","path":"sprites/spr_AlicePH/spr_AlicePH.yy",},},
+    {"id":{"name":"spr_icon_shop","path":"sprites/spr_icon_shop/spr_icon_shop.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Clicker_room","path":"rooms/Clicker_room/Clicker_room.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
