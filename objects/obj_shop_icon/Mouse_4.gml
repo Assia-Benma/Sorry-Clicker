@@ -1,0 +1,1 @@
+global.shop_open = !global.shop_open;

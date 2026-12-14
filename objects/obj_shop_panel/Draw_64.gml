@@ -1,0 +1,1 @@
+draw_sprite(spr_shop_panel, 0, x, y);
